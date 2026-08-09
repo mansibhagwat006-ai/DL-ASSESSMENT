@@ -1,0 +1,3 @@
+# Food Delivery Intelligence Dashboard
+
+This Streamlit application is an end-to-end food delivery intelligence platform that combines interactive CSV data exploration, Plotly visualizations, real-time Keras neural network demand prediction, and model transparency. To run the application locally, install the required dependencies using `pip install -r requirements.txt`, make sure `demand_model.keras`, `demand_scaler.pkl`, and `training_history.pkl` are present in the project folder, and then run the application using `streamlit run app.py`. The application contains four pages: Home, Data Explorer, Demand Predictor, and Model Info.
